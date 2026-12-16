@@ -1,15 +1,13 @@
-### 👋 Hello, World! I'm Juliana Zambon
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FFFFFF&vCenter=true&repeat=false&width=520&lines=Hello%2C+World!+I'm+Juliana+Zambon+%F0%9F%91%8B">
+  <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=1F2328&vCenter=true&repeat=false&width=520&lines=Hello%2C+World!+I+am+Juliana+Zambon+%F0%9F%91%8B">
+</picture>
 
-I’ve always been that curious child who needed to understand how things worked. Today, I work in tech, creating software solutions focused on social impact, promoting female participation in IT, and believing in the exchange of experiences in everything I do.
+I’ve always been that curious kid who needed to understand how things work. Today, I’m a Computer Science student at **UFPR** building software solutions focused on social impact, women in tech, and open knowledge sharing.
 
-As a Computer Science student at UFPR and a researcher at C3SL, I currently develop the SouUFPR app to improve our academic ecosystem. From developing citizen science platforms at the VRI Lab to coordinating communication for the Women’s Programming Marathon (MFP), my goal is to ensure technology serves a social purpose.
-
+As a researcher and **sysadmin** at **C3SL**, I work on maintaining our infrastructure and developing the **SouUFPR** app to connect and improve our academic ecosystem. From building citizen science platforms at the **VRI Lab** to coordinating communications for the **Women’s Programming Marathon (MFP)**, my goal is to ensure technology serves a meaningful purpose.
 
 I’m always looking to connect with people who believe technology should be as diverse as the problems we solve. Let’s exchange ideas and create real impact! ⭐
 
-
-### 📫 Let's connect!
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/juliana-zambon)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zambonjuliana@outlook.com.com)
-
----
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juliana-zambon)
+[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zambonjuliana@outlook.com)
