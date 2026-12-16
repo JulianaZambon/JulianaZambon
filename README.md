@@ -20,4 +20,5 @@ I’m always looking to connect with people who believe technology should be as 
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-21262D?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juliana-zambon)
 [![ResearchGate](https://img.shields.io/badge/-ResearchGate-21262D?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Juliana-Zambon/research)
+[![Lattes](https://img.shields.io/badge/Lattes-21262D?style=for-the-badge)](https://busca-cv-lattes.cnpq.br/curriculo/9020323153527390)
 [![Email](https://img.shields.io/badge/-Email-21262D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zambonjuliana@outlook.com)
