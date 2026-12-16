@@ -1,8 +1,11 @@
 ### 👋 Hello, World! I'm Juliana Zambon
 
-Computer Science student at UFPR and R&D Researcher at the Center for Scientific Computing and Free Software (C3SL), where I serve as a developer for the SouUFPR institutional app. At the Vision, Robotics, and Imaging Laboratory (VRI), I conducted undergraduate research focused on developing the PICCE platform (Inter-institutional Citizen Science in Schools Program), a tool designed for the popularization of science and data collection in scientific protocols. 
+I’ve always been that curious child who needed to understand how things worked. Today, I work in tech, creating software solutions focused on social impact, promoting female participation in IT, and believing in the exchange of experiences in everything I do.
 
-As a social impact tech enthusiast, I was a member of PET Computação, working on various projects connecting technology and the community. I also served as the Communications Coordinator for the Women's Programming Marathon (MFP) and dedicated part of my time to digital volunteering at #tmjUNICEF, focusing on mental health and youth rights
+As a Computer Science student at UFPR and a researcher at C3SL, I currently develop the SouUFPR app to improve our academic ecosystem. From developing citizen science platforms at the VRI Lab to coordinating communication for the Women’s Programming Marathon (MFP), my goal is to ensure technology serves a social purpose.
+
+
+I’m always looking to connect with people who believe technology should be as diverse as the problems we solve. Let’s exchange ideas and create real impact! ⭐
 
 
 ### 📫 Let's connect!
