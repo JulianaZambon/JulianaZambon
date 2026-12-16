@@ -9,12 +9,15 @@ As a researcher and **sysadmin** at **C3SL**, I work on maintaining our infrastr
 
 I’m always looking to connect with people who believe technology should be as diverse as the problems we solve. Let’s exchange ideas and create real impact! ⭐
 
+
 ### Publications
 
 **[Entendimento Socialmente Responsável do Aplicativo Sou UFPR: Um Processo de Design Socialmente Consciente](https://www.researchgate.net/publication/419356833_Entendimento_Socialmente_Responsavel_do_Aplicativo_Sou_UFPR_Um_Processo_de_Design_Socialmente_Consciente)**  
-<sub>Technical Report · UFPR · Nov 2026 · DOI: <code>10.13140/RG.2.2.17787.69283</code></sub>
+*Technical Report · UFPR · Nov 2026 · DOI:* `10.13140/RG.2.2.17787.69283`
+
 
 ### Connect with me!
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juliana-zambon)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zambonjuliana@outlook.com)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-21262D?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juliana-zambon)
+[![ResearchGate](https://img.shields.io/badge/-ResearchGate-21262D?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Juliana-Zambon/research)
+[![Email](https://img.shields.io/badge/-Email-21262D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zambonjuliana@outlook.com)
